@@ -1,0 +1,11 @@
+City,AirQualityIndex,GreenCoverPercentage,TrafficCongestionIndex,CrimeRate,HealthInfraScore
+Bangalore,72,35,78,62,68
+Hyderabad,65,40,70,58,74
+Mumbai,82,25,85,67,63
+Delhi,95,22,90,75,61
+Pune,60,45,65,54,78
+Chennai,70,38,75,63,70
+Ahmedabad,68,30,68,59,69
+Jaipur,62,48,60,50,73
+Kolkata,85,28,80,69,66
+Indore,58,50,58,45,80
